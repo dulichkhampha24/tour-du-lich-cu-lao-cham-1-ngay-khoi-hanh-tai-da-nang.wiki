@@ -1,0 +1,12 @@
+Nhiều người đi tour du lịch Cù Lao Chàm 1 ngày khởi hành tại Đà Nẵng đã có suy nghĩ sẽ quuay lại đây vào một ngày không xa vậy bạn thì sao ? Bạn đã bao giờ đến với Cù Lao Chàm .
+Bài viết ngày hôm nay mình xin giới thiệu những cảnh đẹo cũng như chia sẽ kinh nghiệm đi tour du lịch của mình đến tất cả các bạn.
+## Tour du lịch Cù Lao Chàm 1 ngày khởi hành tại Đà Nẵng
+Đến Đà Nẵng chắc chắn bạn phải tìm cho mình Tour du lịch Cù Lao Chàm để thử hoặc bạn có thể tìm hiểu và đi tự túc để biết được ở đây là một thiên đường như thế nào ? 
+Cảm nhận được nơi đây cuộc sống yên bình đến mức lạ thường mà không kém phần văn minh làm cho những con người thành phố ai cũng trầm ngâm không muốn rời xa nơi này
+Bạn có thể tham khảo lịch trình [Tour du lịch Cù Lao Chàm 1 ngày](https://www.linkedin.com/pulse/tour-cu-lao-cham-da-nang-di%C3%AA-n-l%C3%AA/) để biết thêm chi tiết nhé ! 
+Bạn nghĩ ở đây có gì nào ? mình nghĩ có tất cả những gì bạn nghĩ , từ biển , ẩm thực cho đến khám phá , tiết lộ cho bạn biết mình là một tay phượt nhưng cực thích câu cá mình luôn tìm đến Cù Lao Chàm với [tour câu cá cù lao chàm](tintuctonghop24h2017.wordpress.com/2017/11/27/tour-cau-ca-cu-lao-cham/).
+## Tour Cù Lao Chàm đi bộ dưới biển
+Nếu nói việc đi bộ dưới biển thì không ai không nghĩ đến Phú quốc , nhưng tại miền trung thì có Cù Lao Chàm bạn đã thử. Rất tuyệt vời đấy, tại đây du khách sẽ chim ngưỡng quần thể san hô lớn , và rất đẹp được nhiều người thích thú. Hoạt động lặn ngắm san hô được nhiều du khách đến Cù Lao Chàm quan tâm bởi đây được coi là điểm thu hút chính tại nơi đây.
+Tham khảo thêm [Tour cù lao chàm 1 ngày 1 đêm](https://sites.google.com/site/dichvutonghop2017/du-lich/tour-cu-lao-cham-1-ngay-1-dem-tai-da-nang) tại Đà Nẵng
+Mình đã đi Cù Lao Chàm rất nhiều và mình nghĩ trong thời gian tới mình sẽ đi nơi đây thêm nhiều lần nữa ! Nhưng lần tới mình nghĩ sẽ mình đi cùng với người yêu của mình để có một kỉ niệm đáng nhớ ! 
+Nếu bạn còn chưa rành cũng như đi Cù Lao Chàm thì có thể tham khảo [kinh nghiệm đi tour du lịch cù lao chàm 1 ngày tại Đà Nẵng](https://medium.com/@lephidien1101995/kinh-nghi%E1%BB%87m-%C4%91i-tour-du-l%E1%BB%8Bch-c%C3%B9-lao-ch%C3%A0m-t%E1%BA%A1i-%C4%91%C3%A0-n%E1%BA%B5ng-52a003cdcac) của mình.
